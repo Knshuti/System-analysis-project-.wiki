@@ -1,1 +1,0 @@
-<p1> The class person represents the faculty and stuff and the other class called students represents students . Each class has unique attribtes that correspond to it with also the other class called shared attributes which includes the attributes shared by both students and person class( faculty & stuff ).</p1>
