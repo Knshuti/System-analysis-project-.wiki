@@ -43,3 +43,7 @@ No other items were removed from the initial mockup.
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
 ![CamScanner 09-04-2023 15 56_1](https://github.com/Knshuti/System-analysis-project-/assets/143030077/a733d52f-30c7-44ac-9374-f5ab0e03cc22)
+# Classes and functions.
+1. The class person represents the faculty and stuff and the other class called students represents students . Each class has unique attribtes that correspond to it with also the other class called shared attributes which includes the attributes shared by both students and person class( faculty & stuff ).
+
+2. Breaking down a project into needed objects and functions, as part of the OODA (Object-Oriented Design and Analysis) methodology, aids planning by providing a structured and modular approach. It helps in identifying the essential components of a project, their relationships, and how they interact. This process enhances planning by making it easier to allocate resources, estimate timelines, and assign tasks.
