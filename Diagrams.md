@@ -10,32 +10,32 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-!
-![CamScanner 08-30-2023 15 16_1](https://github.com/Knshuti/System-analysis-project-/assets/143030077/00bae044-062a-4ffc-952b-a2a61559aa42)
+![IMG_4310](https://github.com/Knshuti/System-analysis-project-/assets/143030077/0a837d80-dbd4-44c9-b089-eae36ea9b738)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
-A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Enter them here based on your notes
-2. From Monday's class
-
+The essential overall function of the academic and plan of study pages is to allow students to see an overview of the courses within a degree path and describe both the degree paths themselves and the courses.
+1. Homepage: The homepage serves as a central hub for students, providing easy access to academic resources, campus news, and important 
+             announcements, enhancing your overall university experience and keeping you informed.
+2. Academic page: The academics page on the homepage offers a comprehensive overview of available majors, minors, certificates, and dual degrees, 
+                  helping students explore and plan their academic paths effectively.
+3. Accounting page: The accounting page on the homepage provides essential information and resources for students pursuing an accounting degree or 
+                    interested in accounting courses and career opportunities.
+4. Required courses:The accounting required courses page outlines the specific courses students need to complete for their accounting degree, 
+                    ensuring they stay on track with their academic progress and degree requirements.
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
-
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
-
+1. Due to limited screen space,I prioritized the most essential content and actions on the homepage. I Decide what information is crucial for users to see immediately and placed it at the top.
+2. I Condensed and simplified text content since mobile users tend to skim rather than read lengthy paragraphs, so I used concise and scannable text.
+   this applied to all the four diagrams.
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
-## Items removed from the homepage
-Here we list any items removed due to space restrictions and why they were ("not an essential function")
+## Pages with items added or removed. 
+1.  I've updated the homepage design, but I've focused on the initial view without including the scrolled-down or subsequent pages in this drawing. 
+2.  I used a clean and structured layout to present the list of required courses making it easy for users to understand the course sequence.
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
 
 No other items were removed from the initial mockup.
 
